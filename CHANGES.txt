@@ -1,0 +1,29 @@
+================================================================================
+CAR RENTAL SYSTEM - FINAL VERSION WITH रु. SYMBOL
+================================================================================
+
+✅ ALL ₹ SYMBOLS REPLACED WITH रु.
+
+Changed in these files:
+✓ index.php - Homepage "Pay with eSewa" icon
+✓ user/car_detail.php - Price/Day label and Total Amount label  
+✓ user/receipt.php - Payment Breakdown section
+✓ user/payment_success.php - Payment Breakdown section
+✓ admin/dashboard.php - Total Revenue card
+
+ALL CURRENCY NOW DISPLAYS: रु. (Nepali Rupee)
+
+✅ COMPREHENSIVE LINE-BY-LINE COMMENTS
+   Every PHP file includes detailed explanations of:
+   - What each line does
+   - Why it's needed
+   - How security works
+   - User flow documentation
+
+DEPLOYMENT:
+1. Delete old car_rental from C:\xampp\htdocs\
+2. Extract this ZIP to htdocs
+3. Open http://localhost/car_rental/
+4. All pages now show रु. instead of ₹ or Rs.
+
+Total: 28 files updated with रु. symbol + detailed comments
